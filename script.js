@@ -26,6 +26,13 @@ if (timeElement) {
    timeElement.innerText = hour + ':' + minute + ':' + second;
 }
 
+function goBack() {
+   if (window.history.length > 1) {
+      window.history.back();
+   } else {
+      window.location.href = "index.html";
+   }
+}
 
 
 //light mode/dark mode toggle

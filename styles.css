@@ -277,6 +277,7 @@ body::before{
 .button-primary:hover{color:#061719;background:#6af0d7}
 .button-secondary{border-color:var(--line);color:var(--ink);background:rgba(255,255,255,.025)}
 .button-secondary:hover{border-color:var(--accent);color:var(--accent)}
+.page-back{margin-bottom:1rem}
 .hero-skills{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:1.8rem}
 .hero-skills span{
     padding:.28rem .65rem;
