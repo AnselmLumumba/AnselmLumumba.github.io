@@ -17,8 +17,14 @@ welcome = "good afternoon I am Anslem Lumumba";
 } else {  
 welcome = "good evening i am Anslem Lumumba";  
 }  
-document.getElementById('greet').innerText= welcome
-document.getElementById('time').innerText=hour + ':' + minute + ':' + second
+var greetElement = document.getElementById('greet');
+if (greetElement) {
+   greetElement.innerText = welcome;
+}
+var timeElement = document.getElementById('time');
+if (timeElement) {
+   timeElement.innerText = hour + ':' + minute + ':' + second;
+}
 
 
 
